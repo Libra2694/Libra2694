@@ -6,7 +6,7 @@
 <p align="center">
 <!-- STARTS_HERE_TYPING_SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Dream+without+fear+code+without+limits.;The+best+way+to+predict+the+future+is+to+invent+it.;Sunyi+malam+adalah+teman+terbaik+sang+pemikir.;Simplicity+is+the+ultimate+sophistication.;Not+all+those+who+wander+are+lost.;Strive+not+to+be+a+success+but+rather+to+be+of+value.;In+the+middle+of+difficulty+lies+opportunity." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Dalam+baris+kode+terdapat+bait-bait+harapan.;Time+is+a+river+of+passing+events.;Karya+terbaik+lahir+dari+ketekunan+tiada+henti.;Make+it+simple+but+significant.;In+the+middle+of+difficulty+lies+opportunity.;Setiap+akhir+adalah+awal+yang+baru.;Talk+is+cheap.+Show+me+the+code." alt="Typing SVG" />
   </a>
 <!-- ENDS_HERE_TYPING_SVG -->
 </p>
