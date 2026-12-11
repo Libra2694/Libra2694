@@ -6,7 +6,7 @@
 <p align="center">
 <!-- STARTS_HERE_TYPING_SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Satu+langkah+kecil+hari+ini+adalah+awal+lompatan+besar+esok+hari.;Silence+is+the+canvas+of+deep+thoughts.;Time+is+a+river+of+passing+events.;Setiap+akhir+adalah+awal+yang+baru.;Before+software+can+be+reusable+it+first+has+to+be+usable.;Dalam+hening+kita+merajut+mimpi.;Fokus+pada+proses+hasil+takkan+mengkhianati." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Time+is+a+river+of+passing+events.;Secangkir+kopi+sebaris+kode+sejuta+mimpi.;Dream+without+fear+code+without+limits.;Talk+is+cheap.+Show+me+the+code.;Setiap+akhir+adalah+awal+yang+baru.;Dalam+baris+kode+terdapat+bait-bait+harapan.;Strive+not+to+be+a+success+but+rather+to+be+of+value." alt="Typing SVG" />
   </a>
 <!-- ENDS_HERE_TYPING_SVG -->
 </p>
