@@ -6,7 +6,7 @@
 <p align="center">
 <!-- STARTS_HERE_TYPING_SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Make+it+simple+but+significant.;Time+is+a+river+of+passing+events.;Mulailah+dari+mana+kamu+berada+gunakan+apa+yang+kamu+punya.;Code+never+lies+comments+sometimes+do.;Keberhasilan+dimulai+dari+keputusan+untuk+mencoba.;Hustle+in+silence+let+success+make+the+noise.;Logic+will+get+you+from+A+to+B+imagination+will+take+you+everywhere." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Logic+will+get+you+from+A+to+B+imagination+will+take+you+everywhere.;Code+is+poetry+written+in+logic.;Mulailah+dari+mana+kamu+berada+gunakan+apa+yang+kamu+punya.;Sunyi+malam+adalah+teman+terbaik+sang+pemikir.;Dalam+baris+kode+terdapat+bait-bait+harapan.;Dream+without+fear+code+without+limits.;Strive+not+to+be+a+success+but+rather+to+be+of+value." alt="Typing SVG" />
   </a>
 <!-- ENDS_HERE_TYPING_SVG -->
 </p>
