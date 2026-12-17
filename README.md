@@ -6,7 +6,7 @@
 <p align="center">
 <!-- STARTS_HERE_TYPING_SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Silence+is+the+canvas+of+deep+thoughts.;Mulailah+dari+mana+kamu+berada+gunakan+apa+yang+kamu+punya.;Be+a+voice+not+an+echo.;Waktu+terus+berjalan+tanpa+pernah+menunggu.;Hustle+in+silence+let+success+make+the+noise.;Dalam+hening+kita+merajut+mimpi.;Hidup+adalah+seni+menggambar+tanpa+penghapus." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Strive+not+to+be+a+success+but+rather+to+be+of+value.;Setiap+langkah+adalah+bagian+dari+cerita.;Kebenaran+kode+berada+pada+baris+eksekusi.;Silence+is+the+canvas+of+deep+thoughts.;Simplicity+is+key+to+beautiful+code.;Setiap+akhir+adalah+awal+yang+baru.;Lost+time+is+never+found+again." alt="Typing SVG" />
   </a>
 <!-- ENDS_HERE_TYPING_SVG -->
 </p>
