@@ -6,7 +6,7 @@
 <p align="center">
 <!-- STARTS_HERE_TYPING_SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hustle+in+silence+let+success+make+the+noise.;Strive+not+to+be+a+success+but+rather+to+be+of+value.;Every+moment+is+a+fresh+beginning.;Rintangan+adalah+jembatan+menuju+kekuatan.;Sunyi+malam+adalah+teman+terbaik+sang+pemikir.;Be+a+voice+not+an+echo.;Simplicity+is+key+to+beautiful+code." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Not+all+those+who+wander+are+lost.;Jangan+biarkan+hari+kemarin+menyita+hari+ini.;Code+is+poetry+written+in+logic.;Sunyi+malam+adalah+teman+terbaik+sang+pemikir.;In+the+middle+of+difficulty+lies+opportunity.;Errors+are+proof+that+you+are+trying.;Hidup+adalah+seni+menggambar+tanpa+penghapus." alt="Typing SVG" />
   </a>
 <!-- ENDS_HERE_TYPING_SVG -->
 </p>
