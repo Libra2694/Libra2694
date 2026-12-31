@@ -6,7 +6,7 @@
 <p align="center">
 <!-- STARTS_HERE_TYPING_SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Menulis+kode+membelah+sunyinya+malam.;Mimpi+tanpa+aksi+hanyalah+ilusi.;Code+never+lies+comments+sometimes+do.;Hidup+adalah+seni+menggambar+tanpa+penghapus.;Errors+are+proof+that+you+are+trying.;Kebenaran+kode+berada+pada+baris+eksekusi.;Mulailah+dari+mana+kamu+berada+gunakan+apa+yang+kamu+punya." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Talk+is+cheap.+Show+me+the+code.;Terang+akan+datang+setelah+gulita.;Karya+terbaik+lahir+dari+ketekunan+tiada+henti.;Mimpi+tanpa+aksi+hanyalah+ilusi.;Dalam+hening+kita+merajut+mimpi.;Mulailah+dari+mana+kamu+berada+gunakan+apa+yang+kamu+punya.;Menulis+kode+membelah+sunyinya+malam." alt="Typing SVG" />
   </a>
 <!-- ENDS_HERE_TYPING_SVG -->
 </p>
